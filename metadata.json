@@ -1,0 +1,6 @@
+{
+  "name": "FinFLO — Future of Private Equity 2024",
+  "description": "Step into the future of finance. Explore private equity market insights, investment returns, cutting-edge technology, and exclusive webinars with FinFLO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
